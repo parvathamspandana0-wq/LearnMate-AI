@@ -1,0 +1,23 @@
+
+# Protect API keys and secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore virtual environments
+.venv/
+venv/
+env/
+
+# Ignore local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore temporary files
+*.log
+.DS_Store
